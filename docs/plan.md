@@ -34,6 +34,18 @@ The [React documentary](https://www.youtube.com/watch?v=8pDqJVdNa44) explores ho
 - **Phone:** At 320 and 375 CSS pixels and on a classmate's phone, complete the same task with no clipped controls or horizontal scrolling.
 - **Measurement:** Use a stopwatch to time landing-page entry to a correct bag review. Alternate which version classmates try first. Record time, requests for help and whether they can explain the promise. Reconsider A if it repeatedly delays checkout without improving understanding. These are planned observations.
 
+## Plan revision after instructor clarification
+
+**Front-end simulation.** Publish A and B under the same EKO GitHub Pages site. JavaScript calculates the fictional total and saves the receipt in this browser. Checkout requires no backend, payment processor, account or form submission. Repeat story 4 on the published URL with optional analytics declined.
+
+**Accessibility check.** Alongside the phone and keyboard checks, use VoiceOver or NVDA to identify the size selector, hear the missing-size message and read the final total. At 200% zoom, confirm all actions remain reachable and labels stay readable.
+
+**Google Analytics 4 usage plan.** Count successful simulated checkouts with one event, `demo_checkout_complete`, labeled A or B. Fire it only after the local save succeeds. Reloading history must add zero events. Counts show use among consenting visitors; the timed peer task helps explain differences. In a future build, create a GA4 web stream and verify one deliberate action produces one event in DebugView. Find aggregate counts by event name in GA4’s Events report. [DebugView instructions](https://support.google.com/analytics/answer/7201382)
+
+**Privacy check before enabling analytics.** Explain the purpose and provider in a short notice and offer an optional analytics choice. Load the Google tag only after opt-in. Test that declining sends no Google Analytics requests, withdrawing stops future collection, and the main task works either way. Use fixed labels and clean URLs. Exclude names, email, form text and order references. Check cookie-consent obligations for the audience before release. [Google’s personal data guidance](https://support.google.com/analytics/answer/6366371) · [EU cookie guidance](https://europa.eu/youreurope/business/growing/digitalising/online-privacy/index_en.htm)
+
+**Document review.** This revision responds to instructor guidance. Jit and the partner should each read one story and its pass condition. Record the partner’s explanation, then link the resulting edit or explain why the wording stays. Ask the partner to retry in [review issue #4](https://github.com/Jit380/white-shirt-research/issues/4). Partner feedback on this revision is pending.
+
 ## Decisions and classmate review
 
 | Decision reviewed with AI | Evidence and disposition |
