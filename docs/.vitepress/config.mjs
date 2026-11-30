@@ -9,6 +9,7 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'White Shirt Project',
     nav: [
+      { text: 'Plan', link: '/plan' },
       { text: 'Research', link: '/competitors/' },
       { text: 'Our project', link: '/project' },
       { text: 'Suggest a change', link: 'https://github.com/Jit380/white-shirt-research/issues/new?template=site-feedback.md' }
