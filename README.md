@@ -44,3 +44,5 @@ Prepared with AI assistance. Research claims require verification.
 [Brand archetypes](https://jit380.github.io/white-shirt-research/research/archetypes.html) · [Competitive analysis](https://jit380.github.io/white-shirt-research/research/competitive-analysis.html)
 
 Primary and secondary archetype interpretations link to brand evidence. The analysis compares positioning and proposes research tests without choosing our final brand direction. Fresh Clean Tees was formerly called Fresh Clean Threads; its existing profile URL is preserved.
+
+[Final checkout and Improve submission](https://jit380.github.io/white-shirt-research/improve.html)
