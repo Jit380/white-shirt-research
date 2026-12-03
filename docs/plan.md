@@ -55,3 +55,5 @@ The [React documentary](https://www.youtube.com/watch?v=8pDqJVdNa44) explores ho
 | What checkout belongs in this milestone? | The course example requires a reload check. Plan local demo storage and a fixed fictional price. Implementation, timing and participant results belong to Build. |
 
 **Peer review pending.** [Classmate request #4](https://github.com/Jit380/white-shirt-research/issues/4) asks a reviewer to explain story 4 and how they would test it. Record their actual words, the decision and reason, then link the revision and ask them to retry before closing. The [earlier sizing walkthrough](https://github.com/Jit380/is117-brand-studio/issues/3) is a separate request.
+
+[Built versions, checkout screenshots and Improve evidence](./improve)
