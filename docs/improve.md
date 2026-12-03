@@ -53,7 +53,7 @@ On December 3, a Chromium browser at 375 × 812 opened the production Pages URL,
 
 Mobile Lighthouse runs against the published URLs scored 94 performance and 100 accessibility for A, and 91 performance and 100 accessibility for B. Each score describes a single lab run.
 
-A second published walk used the keyboard for quantity, native radio selection, Add, Review, Confirm, history and Escape. The Review button showed a solid focus outline. [Tablet publication](https://github.com/Jit380/is117-brand-studio/actions/runs/47141104297) · [Production evidence commit](https://github.com/Jit380/is117-brand-studio/commit/2a5afd6f8dfa8fe532b0be1536b0d1d69256e907)
+A second published walk used the keyboard for quantity, native radio selection, Add, Review, Confirm, history and Escape. The Review button showed a solid focus outline. [Tablet publication and live verification](https://github.com/Jit380/is117-brand-studio/actions/runs/47141826628) · [Pages artifact fix and release review](https://github.com/Jit380/is117-brand-studio/pull/8) · [Production evidence commit](https://github.com/Jit380/is117-brand-studio/commit/2a5afd6f8dfa8fe532b0be1536b0d1d69256e907)
 
 ## Feedback and decisions
 
