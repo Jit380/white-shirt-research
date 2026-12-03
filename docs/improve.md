@@ -51,7 +51,7 @@ On December 3, a Chromium browser at 375 × 812 opened the production Pages URL,
 | A after refresh | `EKO-4bd32bb8-7497-4ba9-bf3d-36de9c92f38a` | M | 2 | $40.00 |
 | B after switching | `EKO-4bd32bb8-7497-4ba9-bf3d-36de9c92f38a` | M | 2 | $40.00 |
 
-A separate mobile Lighthouse run against the published product-first URL scored 91 for performance and 100 for accessibility. These scores describe a single lab run.
+Mobile Lighthouse runs against the published URLs scored 94 performance and 100 accessibility for A, and 91 performance and 100 accessibility for B. Each score describes a single lab run.
 
 ## Feedback and decisions
 
@@ -80,3 +80,5 @@ The last paragraph is a draft for Jit to personalize after personally rehearsing
 [Storefront source on the publishing branch](https://github.com/Jit380/is117-brand-studio/tree/feature/brand-001-first-branded-storefront) · [Research source](https://github.com/Jit380/white-shirt-research) · [Checkout issue](https://github.com/Jit380/is117-brand-studio/issues/5) · [Improve evidence issue](https://github.com/Jit380/white-shirt-research/issues/7)
 
 [Checkout implementation](https://github.com/Jit380/is117-brand-studio/commit/f1a58417dc3bbc532272e42e73ea21244a27a9c1) · [Checkout PR #6](https://github.com/Jit380/is117-brand-studio/pull/6) · [Tablet correction and regression PR #7](https://github.com/Jit380/is117-brand-studio/pull/7) · [Storefront publication and live checks](https://github.com/Jit380/is117-brand-studio/actions/runs/47140036112)
+
+[Improve submission PR #8 and engineering review](https://github.com/Jit380/white-shirt-research/pull/8)
