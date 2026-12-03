@@ -53,6 +53,8 @@ On December 3, a Chromium browser at 375 × 812 opened the production Pages URL,
 
 Mobile Lighthouse runs against the published URLs scored 94 performance and 100 accessibility for A, and 91 performance and 100 accessibility for B. Each score describes a single lab run.
 
+A second published walk used the keyboard for quantity, native radio selection, Add, Review, Confirm, history and Escape. The Review button showed a solid focus outline. [Tablet publication](https://github.com/Jit380/is117-brand-studio/actions/runs/47141104297) · [Production evidence commit](https://github.com/Jit380/is117-brand-studio/commit/2a5afd6f8dfa8fe532b0be1536b0d1d69256e907)
+
 ## Feedback and decisions
 
 **Learner decision.** Jit selected story-first because the meaning gives the shopper a reason to buy. An earlier learner visual review asked for a smaller lotus, adjacent text and a continuous purple thread. The resulting [lotus and thread revision](https://github.com/Jit380/is117-brand-studio/commit/90645787c66ec4b17888f3abc88b77e4075c5e2e) remains part of the site.
@@ -79,6 +81,6 @@ The last paragraph is a draft for Jit to personalize after personally rehearsing
 
 [Storefront source on the publishing branch](https://github.com/Jit380/is117-brand-studio/tree/feature/brand-001-first-branded-storefront) · [Research source](https://github.com/Jit380/white-shirt-research) · [Checkout issue](https://github.com/Jit380/is117-brand-studio/issues/5) · [Improve evidence issue](https://github.com/Jit380/white-shirt-research/issues/7)
 
-[Checkout implementation](https://github.com/Jit380/is117-brand-studio/commit/f1a58417dc3bbc532272e42e73ea21244a27a9c1) · [Checkout PR #6](https://github.com/Jit380/is117-brand-studio/pull/6) · [Tablet correction and regression PR #7](https://github.com/Jit380/is117-brand-studio/pull/7) · [Storefront publication and live checks](https://github.com/Jit380/is117-brand-studio/actions/runs/47140036112)
+[Checkout implementation](https://github.com/Jit380/is117-brand-studio/commit/f1a58417dc3bbc532272e42e73ea21244a27a9c1) · [Checkout PR #6](https://github.com/Jit380/is117-brand-studio/pull/6) · [Tablet correction and regression PR #7](https://github.com/Jit380/is117-brand-studio/pull/7) · [Storefront publication and live checks](https://github.com/Jit380/is117-brand-studio/actions/runs/47139766105)
 
 [Improve submission PR #8 and engineering review](https://github.com/Jit380/white-shirt-research/pull/8)
