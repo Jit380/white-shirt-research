@@ -11,7 +11,7 @@
 | A · Story first, Jit’s choice | The shirt, knotted fabric and quilt introduce quiet strength. “The shirt” jumps directly to the selector. | The story gives the shopper a reason to buy. Can someone who is ready to order find the selector without help? |
 | B · Product first | The shirt, $20 price and controls lead. “The meaning” leads back into the lotus story. | A ready shopper can begin sooner. Can they still explain what the shirt means? |
 
-These are design intentions. The two versions share one product form and one checkout implementation. Neither version has measured conversion or customer preference data. The fit disclosure stays beside the selector because EKO has no measured sample.
+These are design intentions. The two versions share one product form and one checkout implementation. The walkthrough below records one classmate’s preference. Conversion was not measured. The fit disclosure appears beside the selector and during review because EKO has no measured sample.
 
 ## From bag to saved receipt
 
@@ -23,7 +23,7 @@ The bag groups shirts by size. Each line shows its quantity and extended price a
 
 ![Saved demo receipt with the lotus, order reference and quiet-strength message](/checkout/confirmation.jpg)
 
-The images show one engineering walkthrough at a 375 CSS-pixel viewport. The reference pictured belongs to that test browser.
+The images show the December 3 engineering walkthrough at a 375 CSS-pixel viewport, before the short-reference and review-copy changes.
 
 ## How saving works
 
@@ -61,13 +61,27 @@ A second published walk used the keyboard for quantity, native radio selection, 
 
 **AI contribution.** AI recommended product-first as an alternate entry, implemented the approved paths, and exercised the checkout in a browser. A draft receipt banner cropped the lotus out on a phone. Inspecting the screenshot led to a new crop from the original image. The performance check led to smaller image downloads. At 768 × 812 the product-first size controls initially started below the screen. Extending the compact photo layout to the tablet breakpoint brought size M into the initial viewport at all four tested widths.
 
-**Human evidence still needed.** No classmate response was recorded on the save-and-reload issue at review time. A phone-sized browser and an axe scan cannot tell us whether a person understood the brand, heard the error in their screen reader, or found their receipt without help. The peer issues stay open.
+### Mayumi Zurita’s walkthrough · December 7, 2026
 
-## Send this to a classmate
+Mayumi tested the published story-first and product-first versions in desktop browser phone emulation. At 375 × 812 she confirmed two medium shirts for $40.00 in each version, found the same receipts after refresh and switching layouts, and preferred B because its controls were visible on entry. At 320 × 640 and 375 × 812 she checked navigation, the missing-size error and keyboard size selection. Her earlier Plan review also documented the expected save-and-reload behavior and clarified the need for a clean starting history. [Checkout feedback][feedback9] · [Mobile and sizing feedback][feedback10] · [Plan feedback][plan12]
 
-> On your phone, open EKO and tell me what the shirt means to you. Find the shirt and try adding it without a size. Then add two medium shirts. Change the quantity to one and back to two. Review the total and confirm the demo order. Copy the reference, refresh, and find your receipt. Open the other version in the same browser and find it again. What reference, size, quantity and total did you see in each version? Where did you hesitate? Please include your device, browser and which version you tried first.
+| Peer feedback | Design decision | Implementation | Commit / PR | Verification |
+| --- | --- | --- | --- | --- |
+| A’s opening lacked an obvious purchase path. [#9][feedback9] | Accept a direct purchase shortcut while retaining the story. | Added “Shop the shirt · $20” below A’s headline. | [Storefront commit][storefront-commit] | First viewport at 320, 375, 768 and 1280px. Activating it lands at the product form. |
+| The header scrolled out of reach at 320px. [#10][feedback10] | Accept a compact sticky header and keep all three destinations available. | The meaning, The shirt and Bag remain accessible at widths up to 800px, with 44px targets. | [Storefront commit][storefront-commit] | Bag reached in one activation after scrolling at 320, 375 and 768px. |
+| The shirt link landed on the photo. [#10][feedback10] | Accept a direct link to the controls. | The shirt links to the named product form. | [Storefront commit][storefront-commit] | Keyboard activation focused the form and brought sizes into view at all four widths. |
+| The fit note gave no next step, and review omitted the limitation. [#10][feedback10] | Accept demo-only guidance and repeat the measurement limitation at review. | Choose your usual regular-tee size for the demo. Measurements are unavailable, as stated by the selector and in review. | [Storefront commit][storefront-commit] | Selector description and review text checked during the M × 2, $40 journey. |
+| The full order reference was difficult to compare on a phone. [#9][feedback9] | Accept a short display label with the complete UUID available for exact matching. | Confirmation and history show a short reference that expands to the full identifier. | [Storefront commit][storefront-commit] | Full ID, size, quantity and $40 total matched after reload and switching versions. A pre-existing receipt also passed the regression test. |
 
-Record the reviewer’s actual words, the decision and reason, any fixing commit and the result of their retest. Also try a physical phone, 200% zoom and VoiceOver or NVDA. [Peer save-and-reload issue](https://github.com/Jit380/white-shirt-research/issues/4) · [Sizing walkthrough](https://github.com/Jit380/is117-brand-studio/issues/3)
+**December 9 engineering verification.** Rechecked the published storefront in Chromium at 320, 375, 768 and 1280px. In fresh browser profiles, each M × 2 order totaled $40, and both layouts exposed exactly one matching saved receipt after reload. At 375px, Cookie Preferences changed Essential Only to Accept All and kept the selection after reload. The four changed production files matched the release byte for byte. Formatting, lint, 7 Node server tests and 31 Chromium browser tests passed. Checks included keyboard navigation, automated axe scans, cookie preference changes and persistence, and the checkout and history behavior above. [Storefront deployment][storefront-run] · [Reply on #9][reply9] · [Reply on #10][reply10] · [Navigation evidence](https://github.com/Jit380/is117-brand-studio/issues/3#issuecomment-7567123248) · [Checkout closeout](https://github.com/Jit380/is117-brand-studio/issues/5#issuecomment-7567123509)
+
+**Independent retest pending.** Mayumi’s December 7 testing predates these changes. [Final peer verification #11][peer11] asks for observations on the new purchase path, navigation, sizing, references, branding and cookie controls.
+
+## Independent retest script
+
+> On your phone, open EKO and tell me what the shirt means to you. Find the shirt and try adding it without a size. Then add two medium shirts. Change the quantity to one and back to two. Review the total and confirm the demo order. Expand the short reference and copy the full identifier, then refresh and find your receipt. Open the other version in the same browser and find it again. What reference, size, quantity and total did you see in each version? Where did you hesitate? Please include your device, browser and which version you tried first.
+
+Record the reviewer’s actual words, the decision and reason, any fixing commit and the result of their retest. Also try a physical phone, 200% zoom and VoiceOver or NVDA. [Final storefront retest][peer11] · [Plan review](https://github.com/Jit380/white-shirt-research/issues/4) · [Sizing walkthrough](https://github.com/Jit380/is117-brand-studio/issues/3)
 
 ## Demo Day speaking notes
 
@@ -75,7 +89,7 @@ Record the reviewer’s actual words, the decision and reason, any fixing commit
 
 “I’ll select M and add two. The review shows $40. When I confirm, JavaScript saves the reference and order details in this browser. Watch what happens when I refresh and open the other version. Both show the same receipt.
 
-“AI helped implement and test the flow. One quality check was comparing the exact reference after reload. Checking only for a confirmation message would have missed a failed save. Earlier visual feedback shaped the smaller lotus and continuous thread. My classmate checkout retest is still pending.”
+“AI helped implement and test the flow. One quality check was comparing the exact reference after reload. Checking only for a confirmation message would have missed a failed save. Earlier visual feedback shaped the smaller lotus and continuous thread. Mayumi verified the original $40 checkout and receipt persistence in both versions. Her retest of the follow-up changes is pending.”
 
 The last paragraph is a draft for Jit to personalize after personally rehearsing. Add a firsthand learning observation and any subsequent peer result before presenting.
 
@@ -84,3 +98,13 @@ The last paragraph is a draft for Jit to personalize after personally rehearsing
 [Checkout implementation](https://github.com/Jit380/is117-brand-studio/commit/f1a58417dc3bbc532272e42e73ea21244a27a9c1) · [Checkout PR #6](https://github.com/Jit380/is117-brand-studio/pull/6) · [Tablet correction and regression PR #7](https://github.com/Jit380/is117-brand-studio/pull/7) · [Storefront publication and live checks](https://github.com/Jit380/is117-brand-studio/actions/runs/47139766105)
 
 [Improve submission PR #8 and engineering review](https://github.com/Jit380/white-shirt-research/pull/8)
+
+
+[feedback9]: https://github.com/Jit380/is117-brand-studio/issues/9
+[feedback10]: https://github.com/Jit380/is117-brand-studio/issues/10
+[plan12]: https://github.com/Jit380/white-shirt-research/issues/12
+[storefront-commit]: https://github.com/Jit380/is117-brand-studio/commit/7a993f1d7ad817c6d6086eeba3a30d30cd3f1d3c
+[storefront-run]: https://github.com/Jit380/is117-brand-studio/actions/runs/48414571248
+[reply9]: https://github.com/Jit380/is117-brand-studio/issues/9#issuecomment-7567148862
+[reply10]: https://github.com/Jit380/is117-brand-studio/issues/10#issuecomment-7567148526
+[peer11]: https://github.com/Jit380/is117-brand-studio/issues/11
